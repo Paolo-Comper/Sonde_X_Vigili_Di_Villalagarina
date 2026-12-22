@@ -285,7 +285,7 @@ static const float DEFAULT_LON = 11.040f;
 // Ciclo continuo con attese corte: serve a verificare in fretta che
 // sensori, rete e MQTT funzionino.
 static constexpr uint32_t SLEEP_SEC = 15;
-static constexpr uint32_t CYCLE_DELAY_MS = 5000;
+static constexpr uint32_t CYCLE_DELAY_MS = 500;
 static constexpr uint32_t NETWORK_TIMEOUT_MS = 30000;
 static constexpr int MQTT_RETRY_COUNT = 2;
 static constexpr uint32_t MQTT_RETRY_DELAY_MS = 1000;
